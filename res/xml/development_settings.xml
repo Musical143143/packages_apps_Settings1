@@ -781,6 +781,11 @@
             settings:controller="com.android.settings.development.quarantine.QuarantinedAppsPreferenceController"
             android:fragment="com.android.settings.development.quarantine.QuarantinedAppsFragment" />
 
+        <SwitchPreference
+            android:key="change_update_source"
+            android:title="@string/title_ota_server"
+            android:summary="@string/use_ota_summary" />
+
     </PreferenceCategory>
 
     <PreferenceCategory
