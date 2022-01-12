@@ -96,6 +96,7 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
         mBatteryBroadcastReceiver.unRegister();
     }
 
+<<<<<<< HEAD
     @Override
     public CharSequence getSummary() {
         return getSummary(true /* batteryStatusUpdate */);
@@ -175,18 +176,14 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
     }
 
     /** Callback which receives text for the label. */
+=======
+    /**
+     * Callback which receives text for the label.
+     */
+>>>>>>> 349096eee55 (Settings: Redesign top level settings)
     @Override
     public void updateBatteryStatus(String label, BatteryInfo info) {
-        mBatteryStatusLabel = label; // Null if adaptive charging is not active
-        if (mPreference == null) {
-            return;
-        }
-        // Do not triggerBatteryStatusUpdate() here to cause infinite loop
-        final CharSequence summary = getSummary(false /* batteryStatusUpdate */);
-        if (summary != null) {
-            mPreference.setSummary(summary);
-        }
-        Log.d(TAG, "updateBatteryStatus: " + label + " summary: " + summary);
+        /* Gaming ROM fr */
     }
 
     @VisibleForTesting
