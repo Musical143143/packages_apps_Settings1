@@ -18,6 +18,7 @@ package com.android.settings.system
 
 import android.content.Context
 import android.os.Build
+import android.os.SystemProperties
 import android.os.SystemUpdateManager
 import android.os.UserManager
 import android.util.Log
@@ -74,35 +75,32 @@ open class SystemUpdatePreferenceController(context: Context, preferenceKey: Str
     }
 
     private suspend fun calculateSummary(): String {
-        val updateInfo = mContext.getSystemUpdateInfo() ?: return getReleaseVersionSummary()
+        val currentVersion = mContext.getString(R.string.e_version_summary,
+            SystemProperties.get("ro.lineage.build.version"))
+        val updateInfo = mContext.getSystemUpdateInfo() ?: return currentVersion
 
         val status = updateInfo.getInt(SystemUpdateManager.KEY_STATUS)
+        val version = updateInfo.getString(SystemUpdateManager.KEY_TITLE)
         if (status == SystemUpdateManager.STATUS_UNKNOWN) {
             Log.d(TAG, "Update statue unknown")
         }
         when (status) {
-            SystemUpdateManager.STATUS_WAITING_DOWNLOAD,
-            SystemUpdateManager.STATUS_IN_PROGRESS,
-            SystemUpdateManager.STATUS_WAITING_INSTALL,
+            SystemUpdateManager.STATUS_WAITING_DOWNLOAD -> {
+                return mContext.getString(R.string.e_version_pending_update_summary, version)
+            }
+            SystemUpdateManager.STATUS_IN_PROGRESS -> {
+                return mContext.getString(R.string.e_version_in_progress_update_summary, version)
+            }
             SystemUpdateManager.STATUS_WAITING_REBOOT -> {
-                return mContext.getString(R.string.android_version_pending_update_summary)
+                return mContext.getString(R.string.e_version_reboot_pending_summary, version)
             }
 
-            SystemUpdateManager.STATUS_IDLE,
-            SystemUpdateManager.STATUS_UNKNOWN -> {
-                val version = updateInfo.getString(SystemUpdateManager.KEY_TITLE)
-                if (!version.isNullOrEmpty()) {
-                    return mContext.getString(R.string.android_version_summary, version)
-                }
+            else -> {
+                return currentVersion
             }
         }
-        return getReleaseVersionSummary()
+        return currentVersion
     }
-
-    private fun getReleaseVersionSummary(): String = mContext.getString(
-        R.string.android_version_summary,
-        Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY,
-    )
 
     companion object {
         private const val TAG = "SysUpdatePrefContr"
