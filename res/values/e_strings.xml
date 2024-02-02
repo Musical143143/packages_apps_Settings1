@@ -18,4 +18,5 @@
     <string name="e_really_remove_account_message">If you remove this account you will not be able to access its data from this device anymore including its emails. You can add it back whenever you want.</string>
     <string name="e_auto_sync_account_title">Auto-refresh contents</string>
     <string name="e_auto_sync_account_summary">Allow apps to automatically refresh contents in the background</string>
+    <string name="e_developer_options">/e/OS developer options</string>
 </resources>
