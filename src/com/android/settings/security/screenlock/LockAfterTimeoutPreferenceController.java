@@ -125,7 +125,7 @@ public class LockAfterTimeoutPreferenceController extends AbstractPreferenceCont
         final CharSequence summary;
         if (preference.isDisabledByAdmin()) {
             summary = mDPM.getResources().getString(DISABLED_BY_IT_ADMIN_TITLE,
-                    () -> mContext.getString(R.string.disabled_by_policy_title));
+                    () -> mContext.getString(R.string.e_disabled_by_policy_title));
         } else {
             // Update summary message with current value
             long currentTimeout = Settings.Secure.getLong(mContext.getContentResolver(),

@@ -42,7 +42,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:gravity="center_horizontal"
-            android:text="@string/disabled_by_policy_title"
+            android:text="@string/e_disabled_by_policy_title"
             android:textAppearance="@style/TextAppearance.AdminDialogTitle"/>
     </LinearLayout>
 

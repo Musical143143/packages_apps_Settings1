@@ -40,7 +40,7 @@ class DeviceAdminStringProviderImpl implements DeviceAdminStringProvider {
     @Override
     public String getDefaultDisabledByPolicyTitle() {
         return mDevicePolicyManager.getResources().getString(DISABLED_BY_IT_ADMIN_TITLE,
-                () -> mContext.getString(R.string.disabled_by_policy_title));
+                () -> mContext.getString(R.string.e_disabled_by_policy_title));
     }
 
     @Override

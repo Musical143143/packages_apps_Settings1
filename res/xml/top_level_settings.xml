@@ -186,6 +186,14 @@
         android:fragment="com.android.settings.privacy.AdvancedPrivacyDashboardFragment"/>
 
     <com.android.settings.widget.HomepagePreference
+        android:key="top_level_parental_control"
+        android:title="@string/parental_control_dashboard_title"
+        android:summary="@string/parental_control_dashboard_summary"
+        android:icon="@drawable/ic_e_settings_parental_control"
+        android:order="-32"
+        android:fragment="com.android.settings.privacy.ParentalControlDashboardFragment"/>
+
+    <com.android.settings.widget.HomepagePreference
         android:fragment="com.android.settings.location.LocationSettings"
         android:icon="@drawable/ic_settings_location"
         android:key="top_level_location"

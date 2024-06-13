@@ -19,4 +19,9 @@
     <string name="e_auto_sync_account_title">Auto-refresh contents</string>
     <string name="e_auto_sync_account_summary">Allow apps to automatically refresh contents in the background</string>
     <string name="e_developer_options">/e/OS developer options</string>
+
+    <string name="parental_control_dashboard_title">Parental Control</string>
+    <string name="parental_control_dashboard_summary">Helps parent to control child device</string>
+
+    <string name="e_disabled_by_policy_title">"This setting is blocked"</string>
 </resources>

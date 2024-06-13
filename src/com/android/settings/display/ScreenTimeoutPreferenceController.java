@@ -65,7 +65,7 @@ public class ScreenTimeoutPreferenceController extends BasePreferenceController 
             preference.setSummary(mContext.getSystemService(DevicePolicyManager.class)
                     .getResources()
                     .getString(DISABLED_BY_IT_ADMIN_TITLE,
-                            () -> mContext.getString(R.string.disabled_by_policy_title)));
+                            () -> mContext.getString(R.string.e_disabled_by_policy_title)));
             ((RestrictedPreference) preference).setDisabledByAdmin(admin);
         } else {
             preference.setSummary(getTimeoutSummary(maxTimeout));
