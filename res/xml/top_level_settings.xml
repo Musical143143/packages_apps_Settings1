@@ -20,6 +20,18 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:key="top_level_settings">
 
+
+    <com.android.settings.widget.HomepagePreference
+        android:key="top_level_star"
+        android:title="@string/starfield_title"
+        settings:layout="@layout/pengu_card_top"
+        android:summary="@string/build_tweaks_summary_title"
+        android:icon="@drawable/ic_starfield"
+        android:order="-160"
+        android:fragment="com.star.field.StarfieldDashboard"
+        settings:layout="@layout/star_dashboard_preference_single"
+        settings:controller="com.star.field.TopLevelExtensionsEntryPreferenceController" />
+
     <com.android.settings.widget.HomepagePreference
         android:fragment="com.android.settings.network.NetworkDashboardFragment"
         android:icon="@drawable/ic_homepage_network"
