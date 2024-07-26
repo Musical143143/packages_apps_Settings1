@@ -75,7 +75,7 @@ public final class ActionDisabledByAdminDialogHelper {
 
         TextView title = mDialogView.findViewById(R.id.admin_support_dialog_title);
         title.setText(devicePolicyManager.getResources().getString(DISABLED_BY_IT_ADMIN_TITLE,
-                () -> mActivity.getString(R.string.disabled_by_policy_title)));
+                () -> mActivity.getString(R.string.e_disabled_by_policy_title)));
 
     }
 
