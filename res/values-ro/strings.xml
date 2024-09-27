@@ -156,7 +156,7 @@
     <string name="proxy_error_invalid_port" msgid="2830054691770209166">"Portul introdus nu este valid."</string>
     <string name="proxy_warning_limited_support" msgid="3277104160797351942">"Proxy-ul HTTP este utilizat de browser, dar nu poate fi utilizat de alte aplicații."</string>
     <string name="proxy_url_title" msgid="3502625766036404073">"Adresă URL fișier PAC: "</string>
-    <string name="radio_info_ping_hostname_v4" msgid="4790577760885127088">"Dă ping adresei IPv4 a numelui de gazdă (www.google.com):"</string>
+    <string name="radio_info_ping_hostname_v4" msgid="4790577760885127088">"Dă ping adresei IPv4 a numelui de gazdă (dns.quad9.net):"</string>
     <string name="radio_info_http_client_test" msgid="5673975677271544085">"Test client HTTP:"</string>
     <string name="ping_test_label" msgid="265427033290391845">"Fă testul de ping"</string>
     <string name="skip_label" msgid="6380034601349015895">"Omite"</string>
