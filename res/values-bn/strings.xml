@@ -156,7 +156,7 @@
     <string name="proxy_error_invalid_port" msgid="2830054691770209166">"আপনার টাইপ করা পোর্টটি বৈধ নয।"</string>
     <string name="proxy_warning_limited_support" msgid="3277104160797351942">"ব্রাউজার দ্বারা ব্যবহৃত HTTP প্রক্সি অন্য অ্যাপ্লিকেশনগুলির দ্বারা ব্যবহৃত নাও হতে পারে৷"</string>
     <string name="proxy_url_title" msgid="3502625766036404073">"PAC URL: "</string>
-    <string name="radio_info_ping_hostname_v4" msgid="4790577760885127088">"হোস্টনামে(www.google.com) IPv4 পিং করুন:"</string>
+    <string name="radio_info_ping_hostname_v4" msgid="4790577760885127088">"হোস্টনামে(dns.quad9.net) IPv4 পিং করুন:"</string>
     <string name="radio_info_http_client_test" msgid="5673975677271544085">"HTTP ক্লায়েন্ট পরীক্ষা:"</string>
     <string name="ping_test_label" msgid="265427033290391845">"পিং পরীক্ষা চালান"</string>
     <string name="skip_label" msgid="6380034601349015895">"এড়িয়ে যান"</string>

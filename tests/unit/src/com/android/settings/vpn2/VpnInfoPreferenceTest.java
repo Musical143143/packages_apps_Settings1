@@ -55,7 +55,7 @@ public class VpnInfoPreferenceTest {
 
         final int helpUrlId = ResourcesUtils.getResourcesId(
                 mContext, "string", "help_url_insecure_vpn");
-        when(mResources.getString(helpUrlId)).thenReturn("https://www.google.com/");
+        when(mResources.getString(helpUrlId)).thenReturn("https://quad9.net/");
 
         mVpnInfoPreference = new VpnInfoPreference(mContext, mAttrs);
         LayoutInflater inflater = mContext.getSystemService(LayoutInflater.class);
