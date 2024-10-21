@@ -23,6 +23,7 @@ import static com.android.internal.display.RefreshRateSettingsUtils.findHighestR
 import android.content.Context;
 import android.hardware.display.DisplayManager;
 import android.os.Handler;
+import android.os.SystemProperties;
 import android.provider.DeviceConfig;
 import android.provider.Settings;
 import android.util.Log;
@@ -85,8 +86,15 @@ public class PeakRefreshRatePreferenceController extends TogglePreferenceControl
         int defaultPeakRefreshRate = Math.round(mPeakRefreshRate);
 
         mPreference = screen.findPreference(getPreferenceKey());
-        mPreference.setSummary(mContext.getString(
-                R.string.peak_refresh_rate_summary, defaultPeakRefreshRate));
+
+        boolean usesContentDetection = SystemProperties.getBoolean(
+            "ro.surface_flinger.use_content_detection_for_refresh_rate", false);
+
+        final String summary = usesContentDetection
+            ? mContext.getString(R.string.peak_refresh_rate_summary, defaultPeakRefreshRate)
+            : mContext.getString(R.string.e_peak_refresh_rate_summary, defaultPeakRefreshRate);
+
+        mPreference.setSummary(summary);
     }
 
     @Override

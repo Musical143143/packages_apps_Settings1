@@ -67,4 +67,7 @@
     <string name="parental_control_dashboard_summary">Helps parent to control child device</string>
 
     <string name="e_disabled_by_policy_title">"This setting is blocked"</string>
+ 
+    <!-- Refresh rate -->
+    <string name="e_peak_refresh_rate_summary">Turn on this option to raise the refresh rate from 60 to %1$d Hz</string>
 </resources>

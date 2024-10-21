@@ -39,4 +39,5 @@
     <string name="e_developer_options">Options /e/OS pour les développeurs</string>
     <string name="parental_control_dashboard_title">Contrôle Parental</string>
     <string name="parental_control_dashboard_summary">Aide les parents à protéger l\'appareil de leur enfant</string>
+    <string name="e_peak_refresh_rate_summary">Activez cette option pour augmenter la fréquence de rafraîchissement de 60 à %1$d Hz</string>
 </resources>
