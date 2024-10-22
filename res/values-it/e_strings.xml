@@ -38,4 +38,5 @@
     <string name="e_version_reboot_pending_summary">/e/OS v<xliff:g id="version" example="6.0">%1$s</xliff:g> - installato Riavvio obbligatorio</string>
     <string name="parental_control_dashboard_title">Controllo Parentale</string>
     <string name="parental_control_dashboard_summary">Aiuta i genitori a controllare il dispositivo del bambino</string>
+    <string name="e_peak_refresh_rate_summary">Attiva questa opzione per aumentare la frequenza di aggiornamento da 60 a %1$d Hz</string>
 </resources>

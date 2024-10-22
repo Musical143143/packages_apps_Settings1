@@ -31,5 +31,5 @@
     <string name="telemetry_dialog_message">Permitirá el informe automático de errores cuando una aplicación se bloquee o se cierre inesperadamente. Reinicia tu dispositivo después de cambiar esta configuración.</string>
     <string name="use_ota_staging_popup_message">Te permitirá descargar e instalar versiones de prueba de /e/ OS. Estas versiones pueden ser inestables y sólo deben utilizarse con fines de prueba. Por favor, acepta sólo si sabes lo que estás haciendo.</string>
     <string name="parental_control_dashboard_title">Control paterno</string>
-    <string name="parental_control_dashboard_summary">Ayuda a los padres a controlar el dispositivo de sus hijos</string>               
+    <string name="e_peak_refresh_rate_summary">Active esta opción para aumentar la frecuencia de actualización de 60 a %1$d Hz</string>
 </resources>
