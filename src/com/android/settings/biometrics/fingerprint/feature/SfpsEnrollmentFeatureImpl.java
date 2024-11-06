@@ -27,6 +27,7 @@ import android.animation.Animator;
 import android.animation.ObjectAnimator;
 import android.content.Context;
 import android.hardware.fingerprint.FingerprintManager;
+import android.text.TextUtils;
 import android.view.View;
 import android.view.animation.AccelerateInterpolator;
 
@@ -34,9 +35,11 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.android.internal.annotations.VisibleForTesting;
+import com.android.settings.biometrics.fingerprint.feature.SfpsUtils;
 import com.android.settings.R;
 
 import java.util.function.Function;
+import java.util.function.Supplier;
 
 public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
     @VisibleForTesting
@@ -44,6 +47,8 @@ public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
 
     @Nullable
     private FingerprintManager mFingerprintManager = null;
+
+    private static final int HELP_RESUME_ENROLL_MSG = 1000;
 
     @Override
     public int getCurrentSfpsEnrollStage(int progressSteps, Function<Integer, Integer> mapper) {
@@ -94,6 +99,20 @@ public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
             mFingerprintManager = context.getSystemService(FingerprintManager.class);
         }
         return mFingerprintManager.getEnrollStageThreshold(index);
+    }
+
+    @Override
+    public void handleOnEnrollmentHelp(int helpMsgId, CharSequence helpString, Supplier supplier) {
+        if (supplier == null || TextUtils.isEmpty(helpString)) {
+            return;
+        }
+        resumeEnrollmentIfNecessary(helpMsgId, helpString.toString(), supplier);
+    }
+
+    private void resumeEnrollmentIfNecessary(int helpMsgId, String helpString, Supplier supplier) {
+        if (helpMsgId == HELP_RESUME_ENROLL_MSG) {
+            SfpsUtils.resumeEnroll();
+        }
     }
 
     @Override
