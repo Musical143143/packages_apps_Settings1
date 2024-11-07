@@ -110,7 +110,9 @@ public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
     }
 
     private void resumeEnrollmentIfNecessary(int helpMsgId, String helpString, Supplier supplier) {
-        if (helpMsgId == HELP_RESUME_ENROLL_MSG) {
+        final boolean useGoogleSfps = getResources().getBoolean(
+                R.bool.config_use_google_side_fps);
+        if (helpMsgId == HELP_RESUME_ENROLL_MSG && useGoogleSfps) {
             SfpsUtils.resumeEnroll();
         }
     }
