@@ -31,7 +31,7 @@ public interface FingerprintFeatureProvider {
      * Gets the feature implementation of SFPS enrollment.
      * @return the feature implementation
      */
-    SfpsEnrollmentFeature getSfpsEnrollmentFeature();
+    SfpsEnrollmentFeature getSfpsEnrollmentFeature(@NonNull Context context);
 
 
     /**
