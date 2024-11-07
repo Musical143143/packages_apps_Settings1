@@ -49,6 +49,11 @@ public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
     private FingerprintManager mFingerprintManager = null;
 
     private static final int HELP_RESUME_ENROLL_MSG = 1000;
+    private Context mContext;
+
+    public SfpsEnrollmentFeatureImpl(Context context) {
+	this.mContext = context;
+    }
 
     @Override
     public int getCurrentSfpsEnrollStage(int progressSteps, Function<Integer, Integer> mapper) {
@@ -110,7 +115,7 @@ public class SfpsEnrollmentFeatureImpl implements SfpsEnrollmentFeature {
     }
 
     private void resumeEnrollmentIfNecessary(int helpMsgId, String helpString, Supplier supplier) {
-        final boolean useGoogleSfps = getResources().getBoolean(
+        final boolean useGoogleSfps = mContext.getResources().getBoolean(
                 R.bool.config_use_google_side_fps);
         if (helpMsgId == HELP_RESUME_ENROLL_MSG && useGoogleSfps) {
             SfpsUtils.resumeEnroll();

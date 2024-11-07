@@ -35,9 +35,9 @@ public class FingerprintFeatureProviderImpl implements FingerprintFeatureProvide
     private SfpsRestToUnlockFeature mSfpsRestToUnlockFeature = null;
 
     @Override
-    public SfpsEnrollmentFeature getSfpsEnrollmentFeature() {
+    public SfpsEnrollmentFeature getSfpsEnrollmentFeature(@NonNull Context context) {
         if (mSfpsEnrollmentFeatureImpl == null) {
-            mSfpsEnrollmentFeatureImpl = new SfpsEnrollmentFeatureImpl();
+            mSfpsEnrollmentFeatureImpl = new SfpsEnrollmentFeatureImpl(context);
         }
         return mSfpsEnrollmentFeatureImpl;
     }

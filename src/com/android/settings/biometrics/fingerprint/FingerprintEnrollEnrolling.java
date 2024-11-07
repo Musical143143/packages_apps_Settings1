@@ -260,7 +260,7 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
             }
         } else if (mCanAssumeSfps) {
             mSfpsEnrollmentFeature = FeatureFactory.getFeatureFactory()
-                    .getFingerprintFeatureProvider().getSfpsEnrollmentFeature();
+                    .getFingerprintFeatureProvider().getSfpsEnrollmentFeature(getApplicationContext());
             setContentView(R.layout.sfps_enroll_enrolling);
             setHelpAnimation();
         } else {
