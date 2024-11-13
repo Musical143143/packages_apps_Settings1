@@ -22,14 +22,13 @@
 
 
     <com.android.settings.widget.HomepagePreference
-        android:key="top_level_star"
+        android:key="top_level_starstar"
         android:title="@string/starfield_title"
         settings:layout="@layout/pengu_card_top"
         android:summary="@string/build_tweaks_summary_title"
         android:icon="@drawable/ic_starfield"
-        android:order="-160"
+        android:order="-180"
         android:fragment="com.star.field.StarfieldDashboard"
-        settings:layout="@layout/star_dashboard_preference_single"
         settings:controller="com.star.field.TopLevelExtensionsEntryPreferenceController" />
 
     <com.android.settings.widget.HomepagePreference
@@ -70,16 +69,6 @@
         android:order="-140"
         android:title="@string/apps_dashboard_title"
         settings:highlightableMenuKey="@string/menu_key_apps"/>
-
-    <com.android.settings.widget.HomepagePreference
-        android:key="top_level_star"
-        android:title="@string/starfield_title"
-        android:summary="@string/build_tweaks_summary_title"
-        android:icon="@drawable/ic_starfield"
-       settings:layout="@layout/pengu_card_top"
-        android:order="-170"
-        android:fragment="com.star.field.StarfieldDashboard"
-        settings:controller="com.star.field.TopLevelExtensionsEntryPreferenceController" />
 
     <com.android.settings.widget.HomepagePreference
         android:fragment="com.android.settings.notification.ConfigureNotificationSettings"

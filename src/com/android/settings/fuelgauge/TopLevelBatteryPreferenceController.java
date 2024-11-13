@@ -96,7 +96,6 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
         mBatteryBroadcastReceiver.unRegister();
     }
 
-<<<<<<< HEAD
     @Override
     public CharSequence getSummary() {
         return getSummary(true /* batteryStatusUpdate */);
@@ -176,11 +175,6 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
     }
 
     /** Callback which receives text for the label. */
-=======
-    /**
-     * Callback which receives text for the label.
-     */
->>>>>>> 349096eee55 (Settings: Redesign top level settings)
     @Override
     public void updateBatteryStatus(String label, BatteryInfo info) {
         /* Gaming ROM fr */
