@@ -213,6 +213,16 @@
             android:summary="@string/proximity_wake_summary"
             android:defaultValue="@*lineageos.platform:bool/config_proximityCheckOnWakeEnabledByDefault"
             settings:requiresConfig="@*lineageos.platform:bool/config_proximityCheckOnWake" />
+ 
+          <com.android.settings.custom.preference.SystemSettingSeekBarPreference
+            android:key="qs_transparency"
+            android:title="@string/qs_transparency_title"
+            android:summary="@string/qs_transparency_summary"
+            android:defaultValue="100"
+            settings:interval="1"
+            settings:units="%"
+            android:max="100"
+            android:min="1" />
 
         <!-- Double tap to sleep -->
         <lineageos.preference.LineageSystemSettingSwitchPreference

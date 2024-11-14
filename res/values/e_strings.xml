@@ -24,7 +24,7 @@
     <string name="e_version">/e/ OS version</string>
 
 <!-- Havoc OS -->
-    <string name="e/os_title" translatable="false">E/OS</string>
+    <string name="eos_title" translatable="false">E/OS</string>
 
     <!-- /e/ legal. -->
     <string name="elicense_title">/e/ legal</string>
@@ -72,8 +72,11 @@
     <string name="e_disabled_by_policy_title">"This setting is blocked"</string>
 
    <!--HavocOS Maintainer -->
-    <string name="e/os_maintainer">E/Os Maintainer</string>
+    <string name="eos_maintainer">E/Os Maintainer</string>
  
+   <!-- QS Transparency -->
+    <string name="qs_transparency_title">Background transparency</string>
+    <string name="qs_transparency_summary">Set transparency level for QS background</string>
 
     <!-- Refresh rate -->
     <string name="e_peak_refresh_rate_summary">Turn on this option to raise the refresh rate from 60 to %1$d Hz</string>
