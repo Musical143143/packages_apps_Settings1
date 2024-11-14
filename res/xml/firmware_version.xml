@@ -41,8 +41,8 @@
 
 <!-- VoidUI Maintainer  -->
     <Preference
-        android:key="e/os_maintainer"
-        android:title="@string/e/os_maintainer"
+        android:key="eos_maintainer"
+        android:title="@string/eos_maintainer"
         android:summary="@string/summary_placeholder"
         settings:enableCopying="true"
         settings:controller="com.android.settings.deviceinfo.firmwareversion.EOsMaintainerPreferenceController"/>
