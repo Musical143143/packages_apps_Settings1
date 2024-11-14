@@ -22,7 +22,7 @@ import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 public class EOsMaintainerPreferenceController extends BasePreferenceController {
     private static final String TAG = "EOsMaintainerPreferenceController";
-    private static final String ROM_PROPERTY = "ro.e/os.maintainer";
+    private static final String ROM_PROPERTY = "ro.eos.maintainer";
     public EOsMaintainerPreferenceController(Context context, String key) {
         super(context, key);
     }
