@@ -59,6 +59,14 @@
     <item name="android:importantForAccessibility">no</item>
   </style>
 
+<style name="CallLogCardStyle">
+    <item name="cardCornerRadius">22dp</item>
+    <item name="cardElevation">8dp</item>
+    <item name="cardBackgroundColor">@color/dialer_card</item>
+    <item name="cardUseCompatPadding">true</item>
+</style>
+
+
   <style name="CallLogActionSupportTextStyle" parent="Dialer.TextAppearance.Secondary.Ellipsize">
     <item name="android:layout_width">match_parent</item>
     <item name="android:layout_height">wrap_content</item>

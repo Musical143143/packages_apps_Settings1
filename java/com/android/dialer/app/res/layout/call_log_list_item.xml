@@ -15,12 +15,14 @@
      limitations under the License.
 -->
 
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-  xmlns:app="http://schemas.android.com/apk/res-auto"
-  android:id="@+id/call_log_list_item"
-  android:layout_width="match_parent"
-  android:layout_height="wrap_content"
-  android:orientation="vertical">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/call_log_list_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialer_gradient_bg"
+    android:orientation="vertical">
 
   <!-- Day group heading. Used to show a "today", "yesterday", "last week" or "other" heading
        above a group of call log entries. -->
@@ -92,13 +94,17 @@
           android:gravity="center_vertical"
           android:layout_marginStart="@dimen/call_log_list_item_info_margin_start">
 
-          <com.android.dialer.widget.BidiTextView
-            android:id="@+id/name"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="@dimen/call_log_name_margin_bottom"
-            android:layout_marginEnd="@dimen/call_log_icon_margin"
-            style="@style/Dialer.TextAppearance.Primary.Ellipsize"/>
+         <com.android.dialer.widget.BidiTextView
+         android:id="@+id/name"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_marginBottom="@dimen/call_log_name_margin_bottom"
+         android:layout_marginEnd="@dimen/call_log_icon_margin"
+         android:textColor="@color/dialer_text_primary"
+         android:textSize="17sp"
+         android:textStyle="bold"
+         style="@style/Dialer.TextAppearance.Primary.Ellipsize"/>
+
 
           <LinearLayout
             android:id="@+id/call_type"

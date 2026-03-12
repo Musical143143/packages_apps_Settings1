@@ -42,11 +42,13 @@
   <color name="track_off_color">@android:color/system_neutral2_500</color>
 
 
-<!-- Fresh Dialer UI -->
-<color name="oos_dialer_background">#E8F8F5</color>
-<color name="oos_dialer_card">#FFD6E7</color>
-<color name="oos_accent">#FF4FA3</color>
-<color name="oos_text_primary">#1A1A1A</color>
-<color name="oos_text_secondary">#6E6E73</color>
+<color name="dialer_gradient_start">#6A11CB</color>
+<color name="dialer_gradient_end">#2575FC</color>
+
+<color name="dialer_card">#FFFFFF</color>
+<color name="dialer_text_primary">#111111</color>
+<color name="dialer_text_secondary">#777777</color>
+<color name="oos_dialer_background">#F5F6FA</color>
+<color name="oos_accent">#FF3B30</color>
 
 </resources>
